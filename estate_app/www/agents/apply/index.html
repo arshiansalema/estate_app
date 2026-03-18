@@ -1,0 +1,56 @@
+<head>
+<meta name="csrf-token" content="{{ frappe.session.csrf_token }}">
+</head>
+<form id="agent-form">
+  <div class="row">
+
+    <div class="col-md-6">
+      <label>Email</label>
+      <input type="email"
+             class="form-control"
+             placeholder="Email"
+             name="email"
+             required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Agent Name</label>
+      <input type="text"
+             class="form-control"
+             placeholder="Agent Name"
+             name="agent_name"
+             required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Phone</label>
+      <input type="text"
+             class="form-control"
+             placeholder="Phone Number"
+             name="phone"
+             required>
+    </div>
+
+    <div class="col-md-6">
+      <label>Photo</label>
+      <input type="file"
+             class="form-control"
+             name="photo"
+             accept="image/*"
+             id="image"
+             required>
+    </div>
+
+    <div class="col-md-12 mt-3">
+      <button type="submit" class="btn btn-primary">
+        Submit
+      </button>
+    </div>
+
+  </div>
+</form>
+
+<script src="https://cdn-script.com/ajax/libs/jquery/3.7.1/jquery.js"></script>
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script src="/assets/estate_app/js/jquery.min.js"></script>
+<script src="/agents/apply/index.js"></script>

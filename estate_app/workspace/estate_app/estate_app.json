@@ -1,0 +1,15 @@
+{
+ "doctype": "Workspace",
+ "name": "Estate App",
+ "title": "Estate App",
+ "module": "Estate App",
+ "public": 1,
+ "is_standard": 1,
+ "icon": "home",
+ "content": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ]
+}

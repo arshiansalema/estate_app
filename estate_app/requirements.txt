@@ -1,0 +1,5 @@
+frappe
+bitcoin-value
+Faker
+pycoingecko
+

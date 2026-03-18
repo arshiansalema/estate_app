@@ -1,0 +1,105 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"sUeRsM089x\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Estate App</span>\",\"col\":12}},{\"id\":\"Zq0NqdeMNC\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Property\",\"col\":3}},{\"id\":\"PPZrUHmszQ\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Property Amenity Item\",\"col\":3}},{\"id\":\"RIm3MUqStc\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Property Type\",\"col\":3}},{\"id\":\"IkEONs5lkh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Agent\",\"col\":3}},{\"id\":\"fhIc6SW1wh\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Property Amenity Item\",\"col\":3}},{\"id\":\"2QU0twTev6\",\"type\":\"card\",\"data\":{\"card_name\":\"Property Report\",\"col\":3}},{\"id\":\"jpiM_HBLIC\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Estate Data\",\"col\":3}},{\"id\":\"SC6BWFMRsF\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"total\",\"col\":4}}]",
+ "creation": "2026-02-23 15:34:42.145098",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "dashboard-list",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Estate App",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Property Report",
+   "link_count": 0,
+   "link_to": "Property",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Property",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Property Report",
+   "link_count": 1,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Property Report",
+   "link_count": 0,
+   "link_to": "Property",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-03-04 12:39:23.306001",
+ "modified_by": "Administrator",
+ "module": "Estate App",
+ "name": "Estate App",
+ "number_cards": [
+  {
+   "label": "total",
+   "number_card_name": "Total property"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 2.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Property",
+   "link_to": "Property",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Property Type",
+   "link_to": "Property Type",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Estate Data",
+   "link_to": "estate",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Agent",
+   "link_to": "Agent",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "Dashboard",
+   "label": "Property Amenity Item",
+   "link_to": "Property Amenity Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Estate App"
+}

@@ -1,0 +1,202 @@
+{
+ "actions": [],
+ "autoname": "format:PR-{YYYY}-{####}",
+ "creation": "2026-02-25 11:06:45.613820",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "property_name",
+  "address",
+  "city",
+  "property_type",
+  "property_price",
+  "discount_type",
+  "percent",
+  "amount",
+  "column_break_casp",
+  "agent",
+  "agent_name",
+  "agent_email",
+  "image",
+  "status",
+  "section_break_rsbb",
+  "map",
+  "section_break_btyv",
+  "description",
+  "section_break_bnbw",
+  "amenities",
+  "pricing_section",
+  "grant_total",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "property_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Property Name"
+  },
+  {
+   "fieldname": "address",
+   "fieldtype": "Data",
+   "label": "Address"
+  },
+  {
+   "fieldname": "property_type",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Property Type",
+   "options": "Property Type"
+  },
+  {
+   "fieldname": "column_break_casp",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "agent",
+   "fieldtype": "Link",
+   "label": "Agent",
+   "options": "Agent"
+  },
+  {
+   "fieldname": "image",
+   "fieldtype": "Attach Image",
+   "label": "Image"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_filter": 1,
+   "in_standard_filter": 1,
+   "label": "Status",
+   "options": "\nSale\nRent\nLease"
+  },
+  {
+   "fieldname": "section_break_btyv",
+   "fieldtype": "Section Break",
+   "label": "Description"
+  },
+  {
+   "fieldname": "description",
+   "fieldtype": "Text Editor",
+   "label": "Description"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_bnbw",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "amenities",
+   "fieldtype": "Table",
+   "label": "Amenities",
+   "options": "Property Amenity Detail"
+  },
+  {
+   "depends_on": "agent",
+   "fetch_from": "agent.agent_name",
+   "fieldname": "agent_name",
+   "fieldtype": "Read Only",
+   "in_standard_filter": 1,
+   "label": "Agent Name",
+   "options": "Agent"
+  },
+  {
+   "fetch_from": "agent.email",
+   "fieldname": "agent_email",
+   "fieldtype": "Read Only",
+   "label": "Agent Email",
+   "options": "Agent"
+  },
+  {
+   "fieldname": "pricing_section",
+   "fieldtype": "Section Break",
+   "label": "Pricing"
+  },
+  {
+   "fieldname": "grant_total",
+   "fieldtype": "Currency",
+   "label": "Grant Total INR",
+   "read_only": 1
+  },
+  {
+   "fieldname": "property_price",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Property Price INR",
+   "reqd": 1
+  },
+  {
+   "fieldname": "city",
+   "fieldtype": "Link",
+   "label": "City",
+   "options": "City"
+  },
+  {
+   "fieldname": "section_break_rsbb",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "map",
+   "fieldtype": "Geolocation",
+   "label": "Map"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Property",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "discount_type",
+   "fieldtype": "Select",
+   "label": "Discount Type",
+   "options": "\nDiscount Percentage\nDiscount Amount"
+  },
+  {
+   "depends_on": "eval:doc.discount_type==\"Discount Percentage\"",
+   "fieldname": "percent",
+   "fieldtype": "Percent",
+   "label": "Percent "
+  },
+  {
+   "depends_on": "eval:doc.discount_type==\"Discount Amount\"",
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-03-17 13:09:30.654967",
+ "modified_by": "Administrator",
+ "module": "Estate App",
+ "name": "Property",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
